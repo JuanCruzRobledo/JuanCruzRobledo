@@ -1,48 +1,40 @@
-<h2 align="left">Hello👋! My name is Juan Cruz Robledo, and I'm a full-stack developer from Mendoza, Argentina.</h2>
+# Juan Cruz Robledo
 
-###
+**Desarrollador backend e IA aplicada** · Mendoza, Argentina
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=juancruzrobledo&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=juancruzrobledo&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
+Armo herramientas para desarrollar con agentes de IA y enseño este método en la UTN Mendoza. Busco un puesto semi senior de backend con IA.
 
-###
+<p>
+  <a href="https://juancruzrobledo.com.ar/es/"><img src="https://img.shields.io/badge/Portafolio-juancruzrobledo.com.ar-B32D07?style=for-the-badge" height="32" alt="Portafolio: juancruzrobledo.com.ar" /></a>
+  <a href="https://juancruzrobledo.com.ar/cv/JuanCruzRobledo-2026.pdf"><img src="https://img.shields.io/badge/CV-PDF-131313?style=for-the-badge" height="32" alt="Descargar CV en PDF" /></a>
+  <a href="https://www.linkedin.com/in/juan-cruz-robledo-807464250/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" height="32" alt="LinkedIn" /></a>
+  <a href="mailto:juancruzrobledo46@gmail.com"><img src="https://img.shields.io/badge/Email-555555?style=for-the-badge&logo=gmail&logoColor=white" height="32" alt="Enviar un email" /></a>
+</p>
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
-</div>
+[English version of the portfolio](https://juancruzrobledo.com.ar/en/)
 
-###
+## Proyectos
 
-<div align="left">
-  <a href="https://www.instagram.com/juancruz_robledo/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-  <a href="juancruzrobledo46@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/juan-cruz-robledo-807464250/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-</div>
+| Proyecto | Qué es | Mi rol | Enlaces |
+|---|---|---|---|
+| **Active Stack** | Instalador en Go que prepara agentes de IA para trabajar con un método | Product Manager y arquitecto, en un equipo de 8 | [Caso](https://juancruzrobledo.com.ar/es/projects/active-stack/) · [Código](https://github.com/Group-Active-IA/active-stack) |
+| **Active IA** | Corrige entregas de Moodle con un agente LLM y publica las notas | Lideré el diseño · implementación compartida | [Caso](https://juancruzrobledo.com.ar/es/projects/active-ia/) · [Código](https://github.com/JuanCruzRobledo/active-ia-correcion-automatica) |
+| **Roch Automotores** | PWA de gestión para un taller mecánico | Diseño, fullstack y arquitectura | [Caso](https://juancruzrobledo.com.ar/es/projects/roch-automotores/) · [Demo](https://roch-automotores.vercel.app/) |
+| **ElBuenSabor** | Backend en Java y Spring Boot para pedidos de una hamburguesería | Backend en un equipo de 4 · académico | [Caso](https://juancruzrobledo.com.ar/es/projects/elbuensabor/) |
+| **MetalLiniers** | Landing bilingüe con un modelo 3D interactivo | Frontend | [Caso](https://juancruzrobledo.com.ar/es/projects/metalliniers/) · [Demo](https://metal-liniers.vercel.app) |
 
-###
+## Con qué trabajo
 
-<br clear="both">
+- **Backend:** Java, Spring Boot, Python, FastAPI, PostgreSQL, MySQL, Docker
+- **Frontend:** TypeScript, React, Next.js, Tailwind CSS
+- **IA aplicada:** Claude Code, sub-agentes, OpenSpec, Engram, Skills y MCP
 
-<img src="https://raw.githubusercontent.com/juancruzrobledo/juancruzrobledo/output/snake.svg" alt="Snake animation" />
+## Docencia
 
-###
+- Profesor en la UTN Facultad Regional Mendoza.
+- Tutor en la TUPSIeD de la UTN San Nicolás: Java en Programación II y React en Programación III.
+- Material abierto que dicto en clase, disponible en el [portafolio](https://juancruzrobledo.com.ar/es/#experiencia).
+
+<br>
+
+<img src="https://raw.githubusercontent.com/juancruzrobledo/juancruzrobledo/output/snake.svg" alt="Animación de la serpiente sobre mis contribuciones" />
